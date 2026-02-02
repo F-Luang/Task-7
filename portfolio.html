@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio - Francis Bryan Luang</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- Top header removed (logo moved into profile card) -->
+
+    <!-- Full-width Profile Card at Top -->
+    <div class="container-fluid bento-grid px-4 mt-5 mb-5">
+        <div class="bento-card p-4 profile-card">
+            <div class="d-flex justify-content-between align-items-start">
+                <div class="d-flex align-items-center gap-3">
+                    <img src="assets/Francis.jpg" alt="Francis" class="profile-image">
+                    <div class="profile-details">
+                        <h2 class="mb-0 fw-bold">Francis Bryan Luang <span class="text-muted fw-normal"
+                                style="font-size:20px; font-weight:200;">He/Him</span></h2>
+                        <p class="text-muted mb-1">Davao City, Philippines</p>
+
+                        <!-- Contact Buttons -->
+                        <div class="d-flex gap-2 flex-wrap mt-2">
+                            <a href="mailto:f.lu-ang.53355@umindanao.edu.ph" class="btn btn-outline-secondary btn-sm">
+                                f.lu-ang.533556@umindanao.edu
+                            </a>
+                            <a href="https://github.com/F-Luang" target="_blank"
+                                class="btn btn-outline-secondary btn-sm">
+                                GitHub
+                            </a>
+                            <a href="https://www.facebook.com/francis.luang.2336/" target="_blank"
+                                class="btn btn-outline-secondary btn-sm">
+                                Facebook
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="um-logo-container">
+                    <img src="assets/UM_LOGO.png" alt="University of Mindanao" class="um-in-card">
+                    <span class="um-text">University of Mindanao</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bento-style container: two columns -->
+    <div class="container-fluid bento-grid px-4">
+        <div class="row g-4">
+            <!-- Left Column: Main Content -->
+            <div class="col-lg-8">
+
+                <!-- About Me Card -->
+                <div class="bento-card p-4">
+                    <h4 class="mb-3 fw-bold"><img src="assets/aboutme.png" alt="About" class="card-icon">About Me</h4>
+                    <p>Hey there! My name is <strong> Francis</strong>.
+                        I am an <em>Information Technology student</em> in University of Mindanao
+                        who enjoys learning about web developing and database management. I have a passion of creating
+                        and designing
+                        user-friendly websites and applications that provide seamless experiences for users. In addition
+                        to my technical skills, I am also a team player and enjoy collaborating with others to achieve
+                        common goals.
+                        When I'm not coding, I enjoy hiking, gaming, and exploring new technologies. Feel free to reach
+                        out to me for any questions or opportunities!
+                    </p>
+                </div>
+
+                <!-- Tech Stack Card -->
+                <div class="bento-card p-4 mt-4">
+                    <h4 class="mb-3 fw-bold"><img src="assets/tech.png" alt="Tech Stack" class="card-icon">Tech Stack
+                    </h4>
+                    <div class="row mb-3">
+                        <div class="col-12">
+                            <h6 class="text-muted mb-2">Frontend</h6>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="badge bg-light text-dark py-2 px-3">JavaScript</span>
+                                <span class="badge bg-light text-dark py-2 px-3">TypeScript</span>
+                                <span class="badge bg-light text-dark py-2 px-3">React</span>
+                                <span class="badge bg-light text-dark py-2 px-3">Next.js</span>
+                                <span class="badge bg-light text-dark py-2 px-3">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <h6 class="text-muted mb-2">Backend</h6>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="badge bg-light text-dark py-2 px-3">MySQL</span>
+                                <span class="badge bg-light text-dark py-2 px-3">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <h6 class="text-muted mb-2">Developer Tools</h6>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-light text-dark py-2 px-3">Git</span>
+                                <span class="badge bg-light text-dark py-2 px-3">GitHub</span>
+                                <span class="badge bg-light text-dark py-2 px-3">VsCode</span>
+                                <span class="badge bg-light text-dark py-2 px-3">Postman</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Card -->
+                <div class="bento-card p-4 mt-4">
+                    <h4 class="mb-3 fw-bold"><img src="assets/projects.png" alt="Projects" class="card-icon">Recent
+                        Projects</h4>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">LoanShark</h5>
+                                    <p class="card-text text-muted small">A web application for managing personal loans
+                                        and tracking repayment schedules.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Wine Predictor</h5>
+                                    <p class="card-text text-muted small">A machine learning project that predicts wine
+                                        quality based on chemical properties.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Pet Adoption System</h5>
+                                    <p class="card-text text-muted small">A web application for managing pet adoptions
+                                        and tracking pet information.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Side Cards -->
+            <div class="col-lg-4">
+                <!-- Hobbies Card -->
+                <div class="bento-card p-4">
+                    <h4 class="mb-3 fw-bold"><img src="assets/hobbies.png" alt="Hobbies" class="card-icon">Hobbies</h4>
+                    <div class="hobbies-content">
+                        <div class="hobby-section mb-3">
+                            <h6 class="hobby-title mb-1">Hiking</h6>
+                            <p class="text-muted small mb-0">I enjoy hiking in the mountains and exploring nature
+                                trails. It helps me
+                                connect with nature and stay active.
+                            </p>
+                        </div>
+
+                        <div class="hobby-section mb-3">
+                            <h6 class="hobby-title mb-1">Gaming</h6>
+                            <p class="text-muted small mb-0">I enjoy playing video games, especially strategy and RPG
+                                games. It helps me relax and challenge my mind.</p>
+                        </div>
+
+                        <div class="hobby-section">
+                            <h6 class="hobby-title mb-1">Gardening</h6>
+                            <p class="text-muted small mb-0">I enjoy tending to my garden and growing vegetables and
+                                herbs. It's a peaceful way to stay connected with nature.</p>
+                        </div>
+
+                        <div class="hobby-section">
+                            <h6 class="hobby-title mb-1">Learning New Skills</h6>
+                            <p class="text-muted small mb-0">I enjoy learning new skills and expanding my knowledge
+                                base. Whether it's a new programming language or a creative hobby, I'm always eager to
+                                grow.</p>
+                        </div>
+
+                        <div class="hobby-section">
+                            <h6 class="hobby-title mb-1">Practice Coding</h6>
+                            <p class="text-muted small mb-0">As an IT student, I must keep practicing my coding skills
+                                to stay sharp and improve my proficiency in various programming languages.</p>
+                        </div>
+
+                        <div class="hobby-section">
+                            <h6 class="hobby-title mb-1">Cooking</h6>
+                            <p class="text-muted small mb-0">I enjoy cooking and trying out new recipes. It's a relaxing
+                                way to unwind and express creativity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Certifications Card -->
+                <div class="bento-card p-4 mt-4">
+                    <h4 class="mb-3 fw-bold"><img src="assets/certification.png" alt="Certifications"
+                            class="card-icon">Recent Certifications</h4>
+                    <div style="min-height: 150px;">
+                        <!-- Placeholder for user to edit -->
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">ITS-DATABASE</h5>
+                                <p class="card-text text-muted small">Completed database management course with emphasis
+                                    on SQL and data modeling.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-3 bg-light text-muted border-top mt-5">
+        <p class="mb-0">© Francis Bryan Lu-ang 2026
+
+        </p>
+    </footer>
+</body>
+
+</html>
